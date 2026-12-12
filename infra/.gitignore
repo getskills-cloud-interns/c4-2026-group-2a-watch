@@ -1,0 +1,7 @@
+# already in your .gitignore. Do not remove these lines.
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl   # actually, DO commit this one - see below
+*.tfvars
+!example.tfvars
