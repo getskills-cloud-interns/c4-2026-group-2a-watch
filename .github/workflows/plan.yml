@@ -36,6 +36,11 @@ jobs:
              role-to-assume: ${{ vars.AWS_PLAN_ROLE_ARN }}
              aws-region: eu-west-1
  
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_PLAN_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+ 
       - uses: hashicorp/setup-terraform@v3
         with:
           terraform_version: 1.9.8
