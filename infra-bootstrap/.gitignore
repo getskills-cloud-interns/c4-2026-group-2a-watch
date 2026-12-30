@@ -1,3 +1,12 @@
-**/.terraform/
+# already in your .gitignore. Do not remove these lines.
 *.tfstate
 *.tfstate.*
+#terraform working directory
+*.terraform/
+**/.terraform/
+.terraform.lock.hcl   # actually, DO commit this one - see below
+# Terraform variable files - protect passwords
+*.tfvars
+# Allow the example file to be uploaded
+!example.tfvars
+!infra\ci.tfvar
